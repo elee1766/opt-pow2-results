@@ -1,0 +1,5 @@
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/cmd/compile/internal/types2/unify.go:579	Or64	const=2	func=(*unifier).nify
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/cmd/go/internal/modload/load.go:1689	Or8	const=4	func=(*packageLoader).applyPkgFlags
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/cmd/vendor/golang.org/x/arch/x86/x86asm/decode.go:1547	Or16	const=64	func=decode1
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/go/types/unify.go:582	Or64	const=2	func=(*unifier).nify
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392	Or8	const=8	func=(*Regexp).String

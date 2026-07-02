@@ -1,0 +1,6 @@
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392	Or8	const=8	func=(*Regexp).String
+dependent	chainlen=1	/tmp/opencode/caddy/modules/logging/filewriter.go:303	Or32	const=64	func=mkdirAllInherit
+dependent	chainlen=1	/tmp/opencode/caddy/modules/logging/filewriter.go:303	Or32	const=64	func=normalizeDirPerm
+dependent	chainlen=2	/tmp/opencode/caddy/modules/logging/filewriter.go:306	Or32	const=8	func=mkdirAllInherit
+dependent	chainlen=2	/tmp/opencode/caddy/modules/logging/filewriter.go:306	Or32	const=8	func=mkdirAllFromFile
+dependent	chainlen=2	/tmp/opencode/caddy/modules/logging/filewriter.go:306	Or32	const=8	func=normalizeDirPerm

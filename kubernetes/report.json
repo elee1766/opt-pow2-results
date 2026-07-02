@@ -1,0 +1,75 @@
+{
+  "target": "/tmp/opencode/kubernetes",
+  "raw_phi_detections": 204,
+  "condsel_confirmations": 836,
+  "unique_cases": 203,
+  "wins": 110,
+  "neutral": 81,
+  "regressions": 7,
+  "unaffected": 5,
+  "chains": 61,
+  "compiled_code_paths": {
+    "wins": 111,
+    "neutral": 81,
+    "regressions": 7,
+    "unaffected": 5
+  },
+  "regression_details": [
+    {
+      "file": "/home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go",
+      "line": 392,
+      "op": "Or8",
+      "const": 8,
+      "func": "(*Regexp).String"
+    },
+    {
+      "file": "/tmp/opencode/kubernetes/vendor/github.com/robfig/cron/v3/parser.go",
+      "line": 171,
+      "op": "Or64",
+      "const": 64,
+      "func": "normalizeFields"
+    },
+    {
+      "file": "/home/a/repo/github.com/elee1766/go/src/go/types/unify.go",
+      "line": 582,
+      "op": "Or64",
+      "const": 2,
+      "func": "(*unifier).nify"
+    },
+    {
+      "file": "/tmp/opencode/kubernetes/vendor/golang.org/x/tools/go/packages/packages.go",
+      "line": 1567,
+      "op": "Or64",
+      "const": 8,
+      "func": "newLoader"
+    },
+    {
+      "file": "/tmp/opencode/kubernetes/vendor/golang.org/x/tools/go/packages/packages.go",
+      "line": 757,
+      "op": "Or64",
+      "const": 8192,
+      "func": "newLoader"
+    },
+    {
+      "file": "/tmp/opencode/kubernetes/vendor/golang.org/x/tools/go/packages/packages.go",
+      "line": 1567,
+      "op": "Or64",
+      "const": 8,
+      "func": "impliedLoadMode"
+    },
+    {
+      "file": "/tmp/opencode/kubernetes/vendor/golang.org/x/tools/go/packages/packages.go",
+      "line": 1572,
+      "op": "Or64",
+      "const": 8192,
+      "func": "impliedLoadMode"
+    }
+  ],
+  "chain_length_distribution": {
+    "2": 26,
+    "3": 19,
+    "4": 9,
+    "5": 6,
+    "9": 1
+  }
+}

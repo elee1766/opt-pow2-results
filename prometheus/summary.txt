@@ -1,0 +1,38 @@
+=== pow2 Or/Xor Report: /tmp/opencode/prometheus ===
+
+Phi detections:        122 raw, 122 unique
+CondSelect confirms:  2015
+
+                      unique  (compiled)
+  wins (chains):        63     (63)   in 39 chains
+  neutral (single):     53     (53)
+  regressions:           2     (2)
+  unaffected (c=1):      4     (4)
+
+--- Chains (longest first) ---
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:59-59  func=newLink
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-117  func=linkFlags
+  len=5  /home/a/go/pkg/mod/github.com/fsnotify/fsnotify@v1.10.1/backend_inotify.go:218-266  func=(*inotify).AddWith
+  len=5  /home/a/go/pkg/mod/github.com/fsnotify/fsnotify@v1.10.1/backend_inotify.go:218-230  func=(*inotify).AddWith.func1
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).AppendPack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=NewBuilder
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Header).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-114  func=newLink
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file.go:330-330  func=MkdirAll
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-93  func=(*File).chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-80  func=Chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_unix.go:261-261  func=openFileNolog
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file.go:330-330  func=Mkdir
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-80  func=chmod
+
+--- Regressions ---
+  /home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392  Or8 const=8  func=(*Regexp).String
+  /home/a/go/pkg/mod/github.com/grafana/regexp@v0.0.0-20250905093917-f7b3be9d1853/syntax/regexp.go:392  Or8 const=8  func=(*Regexp).String
+
+Output: /tmp/pow2-reports/prometheus/
+  report.json      — machine-readable report
+  chains.tsv       — 39 chains (grouped wins)
+  wins.tsv         — 63 individual win entries
+  neutral.tsv      — 53 neutral entries
+  regressions.tsv  — 2 regression entries

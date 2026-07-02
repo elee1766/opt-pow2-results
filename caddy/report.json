@@ -1,0 +1,67 @@
+{
+  "target": "/tmp/opencode/caddy",
+  "raw_phi_detections": 126,
+  "condsel_confirmations": 439,
+  "unique_cases": 126,
+  "wins": 59,
+  "neutral": 54,
+  "regressions": 6,
+  "unaffected": 7,
+  "chains": 39,
+  "compiled_code_paths": {
+    "wins": 59,
+    "neutral": 54,
+    "regressions": 6,
+    "unaffected": 7
+  },
+  "regression_details": [
+    {
+      "file": "/home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go",
+      "line": 392,
+      "op": "Or8",
+      "const": 8,
+      "func": "(*Regexp).String"
+    },
+    {
+      "file": "/tmp/opencode/caddy/modules/logging/filewriter.go",
+      "line": 303,
+      "op": "Or32",
+      "const": 64,
+      "func": "mkdirAllInherit"
+    },
+    {
+      "file": "/tmp/opencode/caddy/modules/logging/filewriter.go",
+      "line": 306,
+      "op": "Or32",
+      "const": 8,
+      "func": "mkdirAllInherit"
+    },
+    {
+      "file": "/tmp/opencode/caddy/modules/logging/filewriter.go",
+      "line": 306,
+      "op": "Or32",
+      "const": 8,
+      "func": "mkdirAllFromFile"
+    },
+    {
+      "file": "/tmp/opencode/caddy/modules/logging/filewriter.go",
+      "line": 303,
+      "op": "Or32",
+      "const": 64,
+      "func": "normalizeDirPerm"
+    },
+    {
+      "file": "/tmp/opencode/caddy/modules/logging/filewriter.go",
+      "line": 306,
+      "op": "Or32",
+      "const": 8,
+      "func": "normalizeDirPerm"
+    }
+  ],
+  "chain_length_distribution": {
+    "2": 18,
+    "3": 13,
+    "4": 6,
+    "5": 2
+  }
+}

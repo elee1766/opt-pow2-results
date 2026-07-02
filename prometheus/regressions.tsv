@@ -1,0 +1,2 @@
+dependent	chainlen=1	/home/a/go/pkg/mod/github.com/grafana/regexp@v0.0.0-20250905093917-f7b3be9d1853/syntax/regexp.go:392	Or8	const=8	func=(*Regexp).String
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392	Or8	const=8	func=(*Regexp).String

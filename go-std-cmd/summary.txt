@@ -1,0 +1,41 @@
+=== pow2 Or/Xor Report: std+cmd ===
+
+Phi detections:        406 raw, 244 unique
+CondSelect confirms:   433
+
+                      unique  (compiled)
+  wins (chains):       118     (203)   in 73 chains
+  neutral (single):    120     (194)
+  regressions:           5     (7)
+  unaffected (c=1):      1     (2)
+
+--- Chains (longest first) ---
+  len=6  /home/a/repo/github.com/elee1766/go/src/cmd/compile/internal/ir/abi.go:41-67  func=setupTextLSym
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:59-59  func=newLink
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-117  func=linkFlags
+  len=5  /home/a/repo/github.com/elee1766/go/src/cmd/internal/obj/objfile.go:346-358  func=(*writer).Sym
+  len=5  /home/a/repo/github.com/elee1766/go/src/cmd/internal/obj/objfile.go:344-356  func=WriteObjFile
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).AppendPack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=NewBuilder
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Header).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-114  func=newLink
+  len=4  /home/a/repo/github.com/elee1766/go/src/cmd/compile/internal/reflectdata/reflect.go:477-503  func=dcommontype
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file.go:330-330  func=MkdirAll
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-93  func=(*File).chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-80  func=Chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_unix.go:261-261  func=openFileNolog
+
+--- Regressions ---
+  /home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392  Or8 const=8  func=(*Regexp).String
+  /home/a/repo/github.com/elee1766/go/src/go/types/unify.go:582  Or64 const=2  func=(*unifier).nify
+  /home/a/repo/github.com/elee1766/go/src/cmd/compile/internal/types2/unify.go:579  Or64 const=2  func=(*unifier).nify
+  /home/a/repo/github.com/elee1766/go/src/cmd/vendor/golang.org/x/arch/x86/x86asm/decode.go:1547  Or16 const=64  func=decode1
+  /home/a/repo/github.com/elee1766/go/src/cmd/go/internal/modload/load.go:1689  Or8 const=4  func=(*packageLoader).applyPkgFlags
+
+Output: /tmp/pow2-reports/go-std-cmd/
+  report.json      — machine-readable report
+  chains.tsv       — 73 chains (grouped wins)
+  wins.tsv         — 118 individual win entries
+  neutral.tsv      — 120 neutral entries
+  regressions.tsv  — 5 regression entries

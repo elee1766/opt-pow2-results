@@ -1,0 +1,43 @@
+=== pow2 Or/Xor Report: /tmp/opencode/kubernetes ===
+
+Phi detections:        204 raw, 203 unique
+CondSelect confirms:   836
+
+                      unique  (compiled)
+  wins (chains):       110     (111)   in 61 chains
+  neutral (single):     81     (81)
+  regressions:           7     (7)
+  unaffected (c=1):      5     (5)
+
+--- Chains (longest first) ---
+  len=9  /tmp/opencode/kubernetes/vendor/github.com/ishidawataru/sctp/sctp.go:525-549  func=(*SCTPConn).SubscribedEvents
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:59-59  func=newLink
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-117  func=linkFlags
+  len=5  /tmp/opencode/kubernetes/vendor/github.com/fsnotify/fsnotify/backend_inotify.go:211-255  func=(*inotify).AddWith
+  len=5  /tmp/opencode/kubernetes/vendor/github.com/fsnotify/fsnotify/backend_inotify.go:211-223  func=(*inotify).AddWith.func1
+  len=5  /tmp/opencode/kubernetes/vendor/github.com/vishvananda/netlink/link_linux.go:3223-3235  func=LinkDeserialize
+  len=5  /tmp/opencode/kubernetes/vendor/github.com/vishvananda/netlink/link_linux.go:3225-3237  func=linkFlags
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).AppendPack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=NewBuilder
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Header).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-114  func=newLink
+  len=4  /tmp/opencode/kubernetes/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).AppendPack
+  len=4  /tmp/opencode/kubernetes/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=NewBuilder
+  len=4  /tmp/opencode/kubernetes/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).pack
+
+--- Regressions ---
+  /home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392  Or8 const=8  func=(*Regexp).String
+  /tmp/opencode/kubernetes/vendor/github.com/robfig/cron/v3/parser.go:171  Or64 const=64  func=normalizeFields
+  /home/a/repo/github.com/elee1766/go/src/go/types/unify.go:582  Or64 const=2  func=(*unifier).nify
+  /tmp/opencode/kubernetes/vendor/golang.org/x/tools/go/packages/packages.go:1567  Or64 const=8  func=newLoader
+  /tmp/opencode/kubernetes/vendor/golang.org/x/tools/go/packages/packages.go:757  Or64 const=8192  func=newLoader
+  /tmp/opencode/kubernetes/vendor/golang.org/x/tools/go/packages/packages.go:1567  Or64 const=8  func=impliedLoadMode
+  /tmp/opencode/kubernetes/vendor/golang.org/x/tools/go/packages/packages.go:1572  Or64 const=8192  func=impliedLoadMode
+
+Output: /tmp/pow2-reports/kubernetes/
+  report.json      — machine-readable report
+  chains.tsv       — 61 chains (grouped wins)
+  wins.tsv         — 110 individual win entries
+  neutral.tsv      — 81 neutral entries
+  regressions.tsv  — 7 regression entries

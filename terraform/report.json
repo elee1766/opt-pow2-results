@@ -1,0 +1,67 @@
+{
+  "target": "/tmp/opencode/terraform",
+  "raw_phi_detections": 140,
+  "condsel_confirmations": 751,
+  "unique_cases": 140,
+  "wins": 72,
+  "neutral": 58,
+  "regressions": 6,
+  "unaffected": 4,
+  "chains": 48,
+  "compiled_code_paths": {
+    "wins": 72,
+    "neutral": 58,
+    "regressions": 6,
+    "unaffected": 4
+  },
+  "regression_details": [
+    {
+      "file": "/home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go",
+      "line": 392,
+      "op": "Or8",
+      "const": 8,
+      "func": "(*Regexp).String"
+    },
+    {
+      "file": "/home/a/repo/github.com/elee1766/go/src/go/types/unify.go",
+      "line": 582,
+      "op": "Or64",
+      "const": 2,
+      "func": "(*unifier).nify"
+    },
+    {
+      "file": "/home/a/go/pkg/mod/golang.org/x/tools@v0.44.0/go/packages/packages.go",
+      "line": 1567,
+      "op": "Or64",
+      "const": 8,
+      "func": "newLoader"
+    },
+    {
+      "file": "/home/a/go/pkg/mod/golang.org/x/tools@v0.44.0/go/packages/packages.go",
+      "line": 757,
+      "op": "Or64",
+      "const": 8192,
+      "func": "newLoader"
+    },
+    {
+      "file": "/home/a/go/pkg/mod/golang.org/x/tools@v0.44.0/go/packages/packages.go",
+      "line": 1567,
+      "op": "Or64",
+      "const": 8,
+      "func": "impliedLoadMode"
+    },
+    {
+      "file": "/home/a/go/pkg/mod/golang.org/x/tools@v0.44.0/go/packages/packages.go",
+      "line": 1572,
+      "op": "Or64",
+      "const": 8192,
+      "func": "impliedLoadMode"
+    }
+  ],
+  "chain_length_distribution": {
+    "2": 21,
+    "3": 19,
+    "4": 5,
+    "5": 3
+  }
+}

@@ -1,0 +1,42 @@
+=== pow2 Or/Xor Report: /tmp/opencode/caddy ===
+
+Phi detections:        126 raw, 126 unique
+CondSelect confirms:   439
+
+                      unique  (compiled)
+  wins (chains):        59     (59)   in 39 chains
+  neutral (single):     54     (54)
+  regressions:           6     (6)
+  unaffected (c=1):      7     (7)
+
+--- Chains (longest first) ---
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:59-59  func=newLink
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-117  func=linkFlags
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).AppendPack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=NewBuilder
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Header).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-114  func=newLink
+  len=4  /home/a/go/pkg/mod/github.com/go-sql-driver/mysql@v1.9.3/packets.go:299-322  func=(*mysqlConn).writeHandshakeResponsePacket
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file.go:330-330  func=MkdirAll
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-93  func=(*File).chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-80  func=Chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_unix.go:261-261  func=openFileNolog
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file.go:330-330  func=Mkdir
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-80  func=chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-73  func=syscallMode
+
+--- Regressions ---
+  /home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392  Or8 const=8  func=(*Regexp).String
+  /tmp/opencode/caddy/modules/logging/filewriter.go:303  Or32 const=64  func=mkdirAllInherit
+  /tmp/opencode/caddy/modules/logging/filewriter.go:306  Or32 const=8  func=mkdirAllInherit
+  /tmp/opencode/caddy/modules/logging/filewriter.go:306  Or32 const=8  func=mkdirAllFromFile
+  /tmp/opencode/caddy/modules/logging/filewriter.go:303  Or32 const=64  func=normalizeDirPerm
+  /tmp/opencode/caddy/modules/logging/filewriter.go:306  Or32 const=8  func=normalizeDirPerm
+
+Output: /tmp/pow2-reports/caddy/
+  report.json      — machine-readable report
+  chains.tsv       — 39 chains (grouped wins)
+  wins.tsv         — 59 individual win entries
+  neutral.tsv      — 54 neutral entries
+  regressions.tsv  — 6 regression entries

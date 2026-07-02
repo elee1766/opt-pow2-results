@@ -1,0 +1,42 @@
+=== pow2 Or/Xor Report: /tmp/opencode/go-ethereum ===
+
+Phi detections:        256 raw, 239 unique
+CondSelect confirms:   532
+
+                      unique  (compiled)
+  wins (chains):       134     (142)   in 81 chains
+  neutral (single):     98     (107)
+  regressions:           6     (6)
+  unaffected (c=1):      1     (1)
+
+--- Chains (longest first) ---
+  len=6  /home/a/go/pkg/mod/github.com/goccy/go-json@v0.10.4/internal/encoder/code.go:729-760  func=(*StructFieldCode).ToOpcode
+  len=6  /home/a/go/pkg/mod/github.com/goccy/go-json@v0.10.4/internal/encoder/code.go:729-791  func=(*StructFieldCode).ToAnonymousOpcode
+  len=6  /home/a/go/pkg/mod/github.com/goccy/go-json@v0.10.4/internal/encoder/code.go:729-744  func=(*StructFieldCode).flags
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:59-59  func=newLink
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-117  func=linkFlags
+  len=5  /home/a/go/pkg/mod/github.com/protolambda/ztyp@v0.2.2/tree/gindex.go:77-77  func=Gindex64.IsLeft
+  len=5  /home/a/go/pkg/mod/github.com/protolambda/ztyp@v0.2.2/tree/gindex.go:94-94  func=Gindex64.BitIter
+  len=5  /home/a/go/pkg/mod/github.com/protolambda/ztyp@v0.2.2/tree/gindex.go:56-56  func=Gindex64.Subtree
+  len=5  /home/a/go/pkg/mod/github.com/protolambda/ztyp@v0.2.2/tree/bitlen.go:40-40  func=BitLength
+  len=5  /home/a/go/pkg/mod/github.com/protolambda/ztyp@v0.2.2/tree/bitlen.go:29-29  func=CoverDepth
+  len=5  /home/a/go/pkg/mod/github.com/protolambda/ztyp@v0.2.2/tree/gindex.go:90-90  func=Gindex64.Depth
+  len=5  /home/a/go/pkg/mod/github.com/protolambda/ztyp@v0.2.2/tree/gindex.go:61-61  func=Gindex64.Anchor
+  len=5  /home/a/go/pkg/mod/github.com/protolambda/ztyp@v0.2.2/tree/bitlen.go:59-74  func=BitIndex
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).AppendPack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=NewBuilder
+
+--- Regressions ---
+  /home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392  Or8 const=8  func=(*Regexp).String
+  /home/a/repo/github.com/elee1766/go/src/go/types/unify.go:582  Or64 const=2  func=(*unifier).nify
+  /home/a/go/pkg/mod/golang.org/x/tools@v0.41.0/go/packages/packages.go:1556  Or64 const=8  func=newLoader
+  /home/a/go/pkg/mod/golang.org/x/tools@v0.41.0/go/packages/packages.go:750  Or64 const=8192  func=newLoader
+  /home/a/go/pkg/mod/golang.org/x/tools@v0.41.0/go/packages/packages.go:1556  Or64 const=8  func=impliedLoadMode
+  /home/a/go/pkg/mod/golang.org/x/tools@v0.41.0/go/packages/packages.go:1561  Or64 const=8192  func=impliedLoadMode
+
+Output: /tmp/pow2-reports/go-ethereum/
+  report.json      — machine-readable report
+  chains.tsv       — 81 chains (grouped wins)
+  wins.tsv         — 134 individual win entries
+  neutral.tsv      — 98 neutral entries
+  regressions.tsv  — 6 regression entries

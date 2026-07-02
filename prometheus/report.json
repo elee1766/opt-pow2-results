@@ -1,0 +1,39 @@
+{
+  "target": "/tmp/opencode/prometheus",
+  "raw_phi_detections": 122,
+  "condsel_confirmations": 2015,
+  "unique_cases": 122,
+  "wins": 63,
+  "neutral": 53,
+  "regressions": 2,
+  "unaffected": 4,
+  "chains": 39,
+  "compiled_code_paths": {
+    "wins": 63,
+    "neutral": 53,
+    "regressions": 2,
+    "unaffected": 4
+  },
+  "regression_details": [
+    {
+      "file": "/home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go",
+      "line": 392,
+      "op": "Or8",
+      "const": 8,
+      "func": "(*Regexp).String"
+    },
+    {
+      "file": "/home/a/go/pkg/mod/github.com/grafana/regexp@v0.0.0-20250905093917-f7b3be9d1853/syntax/regexp.go",
+      "line": 392,
+      "op": "Or8",
+      "const": 8,
+      "func": "(*Regexp).String"
+    }
+  ],
+  "chain_length_distribution": {
+    "2": 17,
+    "3": 13,
+    "4": 5,
+    "5": 4
+  }
+}

@@ -1,0 +1,38 @@
+=== pow2 Or/Xor Report: /tmp/opencode/traefik ===
+
+Phi detections:        189 raw, 188 unique
+CondSelect confirms:  1464
+
+                      unique  (compiled)
+  wins (chains):       103     (103)   in 59 chains
+  neutral (single):     79     (80)
+  regressions:           2     (2)
+  unaffected (c=1):      4     (4)
+
+--- Chains (longest first) ---
+  len=7  /home/a/go/pkg/mod/github.com/tetratelabs/wazero@v1.8.0/imports/wasi_snapshot_preview1/fs.go:1726-1754  func=openFlags
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:59-59  func=newLink
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-117  func=linkFlags
+  len=5  /home/a/go/pkg/mod/github.com/tetratelabs/wazero@v1.8.0/internal/sysfs/open_file_linux.go:17-26  func=toOsOpenFlag
+  len=5  /home/a/go/pkg/mod/github.com/stealthrocket/wasi-go@v0.8.0/systems/unix/file.go:208-220  func=FD.PathOpen
+  len=5  /home/a/go/pkg/mod/github.com/fsnotify/fsnotify@v1.10.1/backend_inotify.go:218-266  func=(*inotify).AddWith
+  len=5  /home/a/go/pkg/mod/github.com/fsnotify/fsnotify@v1.10.1/backend_inotify.go:218-230  func=(*inotify).AddWith.func1
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).AppendPack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=NewBuilder
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Header).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-114  func=newLink
+  len=4  /home/a/go/pkg/mod/github.com/tetratelabs/wazero@v1.8.0/internal/sysfs/open_file_linux.go:17-26  func=withSyscallOflag
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file.go:330-330  func=MkdirAll
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-93  func=(*File).chmod
+
+--- Regressions ---
+  /home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392  Or8 const=8  func=(*Regexp).String
+  /home/a/repo/github.com/elee1766/go/src/go/types/unify.go:582  Or64 const=2  func=(*unifier).nify
+
+Output: /tmp/pow2-reports/traefik/
+  report.json      — machine-readable report
+  chains.tsv       — 59 chains (grouped wins)
+  wins.tsv         — 103 individual win entries
+  neutral.tsv      — 79 neutral entries
+  regressions.tsv  — 2 regression entries

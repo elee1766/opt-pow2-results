@@ -1,0 +1,2 @@
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/go/types/unify.go:582	Or64	const=2	func=(*unifier).nify
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392	Or8	const=8	func=(*Regexp).String

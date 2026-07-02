@@ -1,0 +1,5 @@
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/internal/sync/mutex.go:122	Or32	const=1	func=(*Mutex).lockSlow
+dependent	chainlen=1	/tmp/opencode/kubernetes/vendor/github.com/fxamacker/cbor/v2/encode.go:1235	Or16	const=1	func=encodeNaN
+dependent	chainlen=1	/tmp/opencode/kubernetes/vendor/github.com/fxamacker/cbor/v2/encode.go:1250	Or16	const=1	func=encodeNaN
+dependent	chainlen=1	/tmp/opencode/kubernetes/vendor/github.com/robfig/cron/v3/parser.go:167	Or64	const=1	func=normalizeFields
+dependent	chainlen=1	/tmp/opencode/kubernetes/vendor/github.com/x448/float16/float16.go:142	Or16	const=1	func=FromNaN32ps

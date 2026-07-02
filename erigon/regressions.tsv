@@ -1,0 +1,7 @@
+dependent	chainlen=2	/home/a/go/pkg/mod/golang.org/x/tools@v0.46.0/go/packages/packages.go:762	Or64	const=8192	func=newLoader
+dependent	chainlen=1	/home/a/go/pkg/mod/golang.org/x/tools@v0.46.0/go/packages/packages.go:1585	Or64	const=8	func=newLoader
+dependent	chainlen=1	/home/a/go/pkg/mod/golang.org/x/tools@v0.46.0/go/packages/packages.go:1585	Or64	const=8	func=impliedLoadMode
+dependent	chainlen=2	/home/a/go/pkg/mod/golang.org/x/tools@v0.46.0/go/packages/packages.go:1590	Or64	const=8192	func=impliedLoadMode
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/go/types/unify.go:582	Or64	const=2	func=(*unifier).nify
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392	Or8	const=8	func=(*Regexp).String
+dependent	chainlen=1	/tmp/opencode/erigon/db/kv/mdbx/kv_mdbx.go:1059	Xor64	const=4	func=(*MdbxTx).CreateTable

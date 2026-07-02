@@ -1,0 +1,7 @@
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/go/types/unify.go:582	Or64	const=2	func=(*unifier).nify
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392	Or8	const=8	func=(*Regexp).String
+dependent	chainlen=2	/tmp/opencode/kubernetes/vendor/github.com/robfig/cron/v3/parser.go:171	Or64	const=64	func=normalizeFields
+dependent	chainlen=2	/tmp/opencode/kubernetes/vendor/golang.org/x/tools/go/packages/packages.go:757	Or64	const=8192	func=newLoader
+dependent	chainlen=1	/tmp/opencode/kubernetes/vendor/golang.org/x/tools/go/packages/packages.go:1567	Or64	const=8	func=newLoader
+dependent	chainlen=1	/tmp/opencode/kubernetes/vendor/golang.org/x/tools/go/packages/packages.go:1567	Or64	const=8	func=impliedLoadMode
+dependent	chainlen=2	/tmp/opencode/kubernetes/vendor/golang.org/x/tools/go/packages/packages.go:1572	Or64	const=8192	func=impliedLoadMode

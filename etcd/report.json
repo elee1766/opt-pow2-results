@@ -1,0 +1,67 @@
+{
+  "target": "/tmp/opencode/etcd",
+  "raw_phi_detections": 104,
+  "condsel_confirmations": 353,
+  "unique_cases": 104,
+  "wins": 52,
+  "neutral": 45,
+  "regressions": 6,
+  "unaffected": 1,
+  "chains": 35,
+  "compiled_code_paths": {
+    "wins": 52,
+    "neutral": 45,
+    "regressions": 6,
+    "unaffected": 1
+  },
+  "regression_details": [
+    {
+      "file": "/home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go",
+      "line": 392,
+      "op": "Or8",
+      "const": 8,
+      "func": "(*Regexp).String"
+    },
+    {
+      "file": "/home/a/repo/github.com/elee1766/go/src/go/types/unify.go",
+      "line": 582,
+      "op": "Or64",
+      "const": 2,
+      "func": "(*unifier).nify"
+    },
+    {
+      "file": "/home/a/go/pkg/mod/golang.org/x/tools@v0.45.0/go/packages/packages.go",
+      "line": 1579,
+      "op": "Or64",
+      "const": 8,
+      "func": "newLoader"
+    },
+    {
+      "file": "/home/a/go/pkg/mod/golang.org/x/tools@v0.45.0/go/packages/packages.go",
+      "line": 762,
+      "op": "Or64",
+      "const": 8192,
+      "func": "newLoader"
+    },
+    {
+      "file": "/home/a/go/pkg/mod/golang.org/x/tools@v0.45.0/go/packages/packages.go",
+      "line": 1579,
+      "op": "Or64",
+      "const": 8,
+      "func": "impliedLoadMode"
+    },
+    {
+      "file": "/home/a/go/pkg/mod/golang.org/x/tools@v0.45.0/go/packages/packages.go",
+      "line": 1584,
+      "op": "Or64",
+      "const": 8192,
+      "func": "impliedLoadMode"
+    }
+  ],
+  "chain_length_distribution": {
+    "2": 16,
+    "3": 12,
+    "4": 5,
+    "5": 2
+  }
+}

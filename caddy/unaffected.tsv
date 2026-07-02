@@ -1,0 +1,7 @@
+dependent	chainlen=1	/home/a/go/pkg/mod/github.com/fxamacker/cbor/v2@v2.9.0/encode.go:1230	Or16	const=1	func=encodeNaN
+dependent	chainlen=1	/home/a/go/pkg/mod/github.com/fxamacker/cbor/v2@v2.9.0/encode.go:1245	Or16	const=1	func=encodeNaN
+dependent	chainlen=1	/home/a/go/pkg/mod/github.com/x448/float16@v0.8.4/float16.go:142	Or16	const=1	func=FromNaN32ps
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/internal/sync/mutex.go:122	Or32	const=1	func=(*Mutex).lockSlow
+dependent	chainlen=3	/tmp/opencode/caddy/modules/logging/filewriter.go:309	Or32	const=1	func=normalizeDirPerm
+dependent	chainlen=3	/tmp/opencode/caddy/modules/logging/filewriter.go:339	Or32	const=1	func=mkdirAllInherit
+dependent	chainlen=3	/tmp/opencode/caddy/modules/logging/filewriter.go:349	Or32	const=1	func=mkdirAllFromFile

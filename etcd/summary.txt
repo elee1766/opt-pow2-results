@@ -1,0 +1,42 @@
+=== pow2 Or/Xor Report: /tmp/opencode/etcd ===
+
+Phi detections:        104 raw, 104 unique
+CondSelect confirms:   353
+
+                      unique  (compiled)
+  wins (chains):        52     (52)   in 35 chains
+  neutral (single):     45     (45)
+  regressions:           6     (6)
+  unaffected (c=1):      1     (1)
+
+--- Chains (longest first) ---
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:59-59  func=newLink
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-117  func=linkFlags
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).AppendPack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=NewBuilder
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Header).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-114  func=newLink
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file.go:330-330  func=MkdirAll
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-93  func=(*File).chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-80  func=Chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_unix.go:261-261  func=openFileNolog
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file.go:330-330  func=Mkdir
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-80  func=chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/root_unix.go:210-210  func=rootMkdirAll.func2
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/root_unix.go:210-210  func=rootMkdirAll.func1
+
+--- Regressions ---
+  /home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392  Or8 const=8  func=(*Regexp).String
+  /home/a/repo/github.com/elee1766/go/src/go/types/unify.go:582  Or64 const=2  func=(*unifier).nify
+  /home/a/go/pkg/mod/golang.org/x/tools@v0.45.0/go/packages/packages.go:1579  Or64 const=8  func=newLoader
+  /home/a/go/pkg/mod/golang.org/x/tools@v0.45.0/go/packages/packages.go:762  Or64 const=8192  func=newLoader
+  /home/a/go/pkg/mod/golang.org/x/tools@v0.45.0/go/packages/packages.go:1579  Or64 const=8  func=impliedLoadMode
+  /home/a/go/pkg/mod/golang.org/x/tools@v0.45.0/go/packages/packages.go:1584  Or64 const=8192  func=impliedLoadMode
+
+Output: /tmp/pow2-reports/etcd/
+  report.json      — machine-readable report
+  chains.tsv       — 35 chains (grouped wins)
+  wins.tsv         — 52 individual win entries
+  neutral.tsv      — 45 neutral entries
+  regressions.tsv  — 6 regression entries

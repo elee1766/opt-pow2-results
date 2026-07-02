@@ -1,0 +1,42 @@
+=== pow2 Or/Xor Report: /tmp/opencode/pebble ===
+
+Phi detections:         95 raw, 95 unique
+CondSelect confirms:   283
+
+                      unique  (compiled)
+  wins (chains):        51     (51)   in 34 chains
+  neutral (single):     37     (37)
+  regressions:           6     (6)
+  unaffected (c=1):      1     (1)
+
+--- Chains (longest first) ---
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:59-59  func=newLink
+  len=5  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-117  func=linkFlags
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).AppendPack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=NewBuilder
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Message).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/vendor/golang.org/x/net/dns/dnsmessage/message.go:351-360  func=(*Header).pack
+  len=4  /home/a/repo/github.com/elee1766/go/src/net/interface_linux.go:105-114  func=newLink
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file.go:330-330  func=MkdirAll
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-93  func=(*File).chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-80  func=Chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_unix.go:261-261  func=openFileNolog
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file.go:330-330  func=Mkdir
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-80  func=chmod
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/file_posix.go:66-73  func=syscallMode
+  len=3  /home/a/repo/github.com/elee1766/go/src/os/root_unix.go:210-210  func=rootMkdirAll.func2
+
+--- Regressions ---
+  /home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go:392  Or8 const=8  func=(*Regexp).String
+  /home/a/repo/github.com/elee1766/go/src/go/types/unify.go:582  Or64 const=2  func=(*unifier).nify
+  /home/a/go/pkg/mod/golang.org/x/tools@v0.39.0/go/packages/packages.go:1547  Or64 const=8  func=newLoader
+  /home/a/go/pkg/mod/golang.org/x/tools@v0.39.0/go/packages/packages.go:750  Or64 const=8192  func=newLoader
+  /home/a/go/pkg/mod/golang.org/x/tools@v0.39.0/go/packages/packages.go:1547  Or64 const=8  func=impliedLoadMode
+  /home/a/go/pkg/mod/golang.org/x/tools@v0.39.0/go/packages/packages.go:1552  Or64 const=8192  func=impliedLoadMode
+
+Output: /tmp/pow2-reports/pebble/
+  report.json      — machine-readable report
+  chains.tsv       — 34 chains (grouped wins)
+  wins.tsv         — 51 individual win entries
+  neutral.tsv      — 37 neutral entries
+  regressions.tsv  — 6 regression entries

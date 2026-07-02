@@ -1,0 +1,40 @@
+{
+  "target": "/tmp/opencode/traefik",
+  "raw_phi_detections": 189,
+  "condsel_confirmations": 1464,
+  "unique_cases": 188,
+  "wins": 103,
+  "neutral": 79,
+  "regressions": 2,
+  "unaffected": 4,
+  "chains": 59,
+  "compiled_code_paths": {
+    "wins": 103,
+    "neutral": 80,
+    "regressions": 2,
+    "unaffected": 4
+  },
+  "regression_details": [
+    {
+      "file": "/home/a/repo/github.com/elee1766/go/src/regexp/syntax/regexp.go",
+      "line": 392,
+      "op": "Or8",
+      "const": 8,
+      "func": "(*Regexp).String"
+    },
+    {
+      "file": "/home/a/repo/github.com/elee1766/go/src/go/types/unify.go",
+      "line": 582,
+      "op": "Or64",
+      "const": 2,
+      "func": "(*unifier).nify"
+    }
+  ],
+  "chain_length_distribution": {
+    "2": 22,
+    "3": 24,
+    "4": 6,
+    "5": 6,
+    "7": 1
+  }
+}

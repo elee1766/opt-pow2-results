@@ -1,0 +1,43 @@
+go-std-cmd (https://github.com/golang/go)
+wins: 118
+regs: 5
+---
+traefik (https://github.com/traefik/traefik)
+wins: 103
+regs: 2
+---
+kubernetes (https://github.com/kubernetes/kubernetes)
+wins: 110
+regs: 7
+---
+go-ethereum (https://github.com/ethereum/go-ethereum)
+wins: 134
+regs: 6
+---
+erigon (https://github.com/erigontech/erigon)
+wins: 129
+regs: 7
+---
+prometheus (https://github.com/prometheus/prometheus)
+wins: 63
+regs: 2
+---
+etcd (https://github.com/etcd-io/etcd)
+wins: 52
+regs: 6
+---
+terraform (https://github.com/hashicorp/terraform)
+wins: 72
+regs: 6
+---
+compress (https://github.com/klauspost/compress)
+wins: 67
+regs: 0
+---
+caddy (https://github.com/caddyserver/caddy)
+wins: 59
+regs: 6
+---
+pebble (https://github.com/cockroachdb/pebble)
+wins: 51
+regs: 6

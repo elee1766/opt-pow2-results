@@ -1,0 +1,24 @@
+{
+  "target": "/tmp/opencode/compress",
+  "raw_phi_detections": 108,
+  "condsel_confirmations": 165,
+  "unique_cases": 108,
+  "wins": 67,
+  "neutral": 40,
+  "regressions": 0,
+  "unaffected": 1,
+  "chains": 46,
+  "compiled_code_paths": {
+    "wins": 67,
+    "neutral": 40,
+    "regressions": 0,
+    "unaffected": 1
+  },
+  "regression_details": [],
+  "chain_length_distribution": {
+    "2": 19,
+    "3": 20,
+    "4": 5,
+    "5": 2
+  }
+}

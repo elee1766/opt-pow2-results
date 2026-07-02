@@ -1,0 +1,1 @@
+dependent	chainlen=1	/home/a/repo/github.com/elee1766/go/src/internal/sync/mutex.go:122	Or32	const=1	func=(*Mutex).lockSlow
